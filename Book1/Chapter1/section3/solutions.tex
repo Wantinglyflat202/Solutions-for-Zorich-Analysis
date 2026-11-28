@@ -166,8 +166,8 @@ a):\\
 \Rightarrow& y\in f(B)\\
 \Rightarrow& f(A)\subset f(B)
 \end{align*}
-考虑$f:\{0,1,2\}\to \{1,2\},f(0)=1,f(1)=1,f(2)=2,A=\{0\},B=\{0,1\}$\\
-则可得到一个反例
+考虑$f:\{0,1,2\}\to \{1,2\},f(0)=1,f(1)=1,f(2)=2,A=\{0\},B=\{1,2\}$\\
+则可得到一个反例\\
 b):\\
 \begin{align*}
 A\neq \varnothing\Rightarrow& \exists x_0\in A\\
@@ -189,7 +189,7 @@ d):\\
 \Leftrightarrow& \exists x_0\in A\cup B \land f(x_0)=y\\
 \Leftrightarrow& \exists x_0, ((x_0\in A)\lor (x_0\in B))\land f(x_0)=y\\
 \Leftrightarrow& \exists x_0, ((x_0\in A)\land f(x_0)=y)\lor((x_0\in B)\land f(x_0)=y)\\
-\Leftrightarrow& (y\in f(A))\lor(y\in f(b))\\
+\Leftrightarrow& (y\in f(A))\lor(y\in f(B))\\
 \Leftrightarrow& y\in f(A)\cup f(B)
 \end{align*}
 e):\\
@@ -243,4 +243,5 @@ k):\\
 \Rightarrow& y\in B^\prime\\
 \Rightarrow& f(f^{-1}(B^\prime))\subset B^\prime
 \end{align*}
+需要指出的是，$k)$中的包含关系不能取为相同与映射是否为满射有关
 \end{solution}
