@@ -245,3 +245,41 @@ k):\\
 \end{align*}
 需要指出的是，$k)$中的包含关系不能取为相同与映射是否为满射有关
 \end{solution}
+\begin{exercise}
+请证明:\\
+映射$f:X\to Y$是\\
+\begin{align*}
+a):&\text{满射},\text{当且仅当}f(f^{-1}(B^\prime))=B^\prime\text{对任何集合} B^\prime \subset Y\text{都成立}\\
+b):&\text{双射},\text{当且仅当}(f^{-1}(f(A))=A)\land (f(f^{-1}(B^\prime))=B^\prime)\text{对任何集合} A\subset X\\
+   &\text{以及任何集合}B^\prime \subset Y\text{都成立}
+\end{align*}
+\end{exercise}
+\begin{solution}
+a):\\
+\begin{align*}
+\Rightarrow&:\\
+&\text{若映射是满射}\\
+\Leftrightarrow& \forall y\in Y,\exists x,f(x)=y\\
+\Rightarrow& \forall B^\prime \subset Y,\exists A\subset X,f(A)=B^\prime\\
+\Rightarrow& f^{-1}(B^\prime)=A,f(A)=B^\prime\\
+\Rightarrow& f(f^{-1}(B^\prime))=B^\prime\\
+\Leftarrow&:\\
+&\forall B^\prime \subset Y,f(f^{-1}(B^\prime))=B^\prime\\
+\Rightarrow& \forall y_0\in Y,\text{取} B^\prime=\{y_0\}\\
+\Rightarrow& f(f^{-1}(\{y_0\}))=\{y_0\}\\
+\Rightarrow& f^{-1}(\{y_0\})\neq \varnothing\\
+\Rightarrow& \exists x_0\in X,f(x_0)=y_0\\
+\Rightarrow& \text{映射是满射}
+\end{align*}
+b):\\
+\begin{align*}
+&\text{若}\exists x_1,x_2\in X,f(x_1)=f(x_2)=y_0\land x_1\neq x_2\\
+\Rightarrow& \text{取} A=\{x_1\}\\
+\Rightarrow& f(A)=\{y_0\},f^{-1}(\{y_0\})=\{x_1,x_2\}\\
+\Rightarrow& A\subset f^{-1}(f(A)),\text{导出矛盾},\text{因此映射必为单射}\\
+& \text{又在映射单射时，可以很容易地证明} f^{-1}(f(A))=A\\
+\Rightarrow& \text{映射为单射}\Leftrightarrow f^{-1}(f(A))=A\\
+&\text{因此} (f^{-1}(f(A))=A)\land (f(f^{-1}(B^\prime))=B^\prime)\Leftrightarrow \text{既单射也满射}\\
+\Leftrightarrow& \text{映射为双射}
+\end{align*}
+\end{solution}
