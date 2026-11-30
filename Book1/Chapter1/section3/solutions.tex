@@ -283,3 +283,53 @@ b):\\
 \Leftrightarrow& \text{映射为双射}
 \end{align*}
 \end{solution}
+\newpage
+\begin{exercise}
+请检验: 关于映射$f:X\to Y$的下列命题等价:\\
+\begin{align*}
+a):&f\text{是单射}\\
+b):&\text{对于任何集合}A\subset X,\text{有}f^{-1}(f(A))=A\\
+c):&\text{对于}X\text{的任何两个子集}A,B,\text{有}f(A\cap B)=f(A)\cap f(B)\\
+d):&f(A)\cap f(B)=\varnothing \Leftrightarrow A\cap B =\varnothing\\
+e):&\text{如果}X\supset A\supset B ,\text{则}f(A\backslash B)=f(A)\backslash f(B)
+\end{align*}
+\end{exercise}
+\begin{solution}.\\
+采用轮转证法:\\
+\begin{align*}
+a)\Rightarrow b):&\\
+&x\in f^{-1}(f(A))\\
+\Leftrightarrow&  f(x) \in f(A)\\
+\Leftrightarrow& \exists x_0\in A ,f(x_0)=f(x)\\
+\Leftrightarrow& x=x_0,x\in A\text{（因为单射）}\\
+b)\Rightarrow c):& \\
+& y\in f(A)\cap f(B)\\
+\Leftrightarrow& (\exists x_1\in A,f(x_1)=y)\land(\exists x_2\in B,f(x_2)=y)\\
+&\text{若}x_1\neq x_2,\text{则取} C=\{x_1\}, f(C)=\{y\},x_2\in f^{-1}(\{y\}),\to C\neq f^{-1}(f(C))\\
+&\text{因此}x_1=x_2\\
+\Leftrightarrow& \exists x_0\in A\cap B,f(x_0)=y\\
+\Leftrightarrow& y\in f(A\cap B)\\
+c)\Rightarrow d):&\\
+&A\cap B=\varnothing\\
+\Leftrightarrow& f(A\cap B)=\varnothing\\
+\Leftrightarrow& f(A)\cap f(B)=\varnothing\\
+d)\Rightarrow e):&\\
+&y\in f(A\backslash B)\\
+\Leftrightarrow& \exists x_0\in A\land x\notin B,f(x_0)=y\\
+&\text{又，若}\exists x_1\in B,f(x_1)=y\\
+\Rightarrow& \{x_0\}\cap \{x_1\}=\varnothing \land f(\{x_0\})\cap f(\{x_1\})=\{y\}\neq \varnothing\\
+\Rightarrow& \text{与d)矛盾},\Rightarrow y\notin f(B)\\
+\Rightarrow& y\in f(A)\backslash f(B)\\
+&\text{又}:\\
+&y\in f(A)\backslash f(B)\\
+\Rightarrow& y\in f(A)\land y\notin f(B)\\
+\Rightarrow& (\exists x_0\in A\land f(x_0)=y)\land (\forall x\in B,f(x)\neq y)\\
+\Rightarrow& x_0\notin B, x_0\in A\backslash B\land f(x_0)=y\\
+\Rightarrow& y\in f(A\backslash B)\\
+e)\Rightarrow a):&\\
+&\text{若}\exists x_1,x_2\in A, (x_1\neq x_2)\land( f(x_1)=f(x_2))\\
+\Rightarrow& \text{取} A=\{x_1,x_2\},B=\{x_1\}\\
+\Rightarrow& \varnothing= f(A)\backslash f(B)\neq \{y\}=f(\{x_2\})=f(A\backslash B)\\
+\Rightarrow& \text{与e)矛盾，因此} x_1=x_2,\Rightarrow f \text{为单射}
+\end{align*}
+\end{solution}
