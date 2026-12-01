@@ -333,3 +333,83 @@ e)\Rightarrow a):&\\
 \Rightarrow& \text{与e)矛盾，因此} x_1=x_2,\Rightarrow f \text{为单射}
 \end{align*}
 \end{solution}
+\begin{exercise}
+请证明以下命题:\\
+\begin{align*}
+a):&\\
+&\text{定义} f:X\to Y, g:Y\to X,\text{若满足} g\circ f=e_X,\text{则称}g\text{是}f\text{的左逆映射}\\
+&\text{而}f\text{是}g\text{的右逆映射},\text{请证明，可能存在多个单侧逆映射，即单侧逆映射不唯一}\\
+b):&\\
+&\text{设映射} f:X\to Y\text{与}g: Y\to Z\text{是双射},\text{请证明}:\\
+&g\circ f: X\to Z \text{是双射},\text{并且} (g\circ f)^{-1}=f^{-1}\circ g^{-1}\\
+c):&\\
+&\text{请证明}: (g\circ f)^{-1}(C)= f^{-1}(g^{-1}(C)) \text{对于任何映射} f:X\to Y,g:Y\to Z\\
+&\text{以及任何集合} C\subset Z\text{都成立}\\
+d):&\\
+&\text{请验证}:\text{由}(x,y)\mapsto  (y,x)\text{给出的映射}F: X\times Y\to Y\times X\text{是双射}\\
+&\text{请描述互逆映射}f: X\to Y \text{与} f^{-1}: Y\to X \text{的图像之间的相互联系}
+\end{align*}
+\end{exercise}
+\begin{solution}.\\
+a):\\
+\begin{align*}
+&\text{考虑} X=\{a_0\},Y=\{b_0b_1\}\\
+\Rightarrow& f_1: a_0\mapsto b_0, f_2: a_0\mapsto b_1, g:Y\to X \land g(b_0)=g(b_1)=a_0\\
+\Rightarrow& g\circ f_1=e_X\land g\circ f_2=e_X\\
+\Rightarrow& \text{右逆映射不唯一，左逆映射可以类似构造}
+\end{align*}
+b):\\
+\begin{align*}
+&\forall y_0\in Y,\exists x_0\in X,f(x_0)=y_0\land \forall z_0\in Z,\exists y_1\in Y, g(y_1)=z_0\\
+\Rightarrow& \forall z_1\in Z,\exists y_2\in Y,x_1\in X, f(x_1)=y_2\land g(y_2)=z_1\\
+\Rightarrow& g\circ f\text{是满射}\\
+&\forall x_1\neq x_2, f(x_1)\neq f(x_2)\land \forall y_1\neq y_2,g(y_1)\neq g(y_2)\\
+\Rightarrow& \forall x_1\neq x_2, g(f(x_1))\neq g(f(x_2))\Rightarrow g\circ f\text{是单射}\\
+\Rightarrow& g\circ f\text{是双射}\\
+&\text{若} (g\circ f)(x_0)=z_0, \exists y_0, f(x_0)=y_0\land g(y_0)=z_0\\
+\Rightarrow& (g\circ f)^{-1}(z_0)=x_0\\
+&\text{又因为}f,g\text{双射}, g^{-1}(z_0)=y_0\land f^{-1}(y_0)=x_0\\
+\Rightarrow& (f^{-1}\circ g^{-1})(z_0)=x_0\\
+\Rightarrow& \forall z_0\in Z, (g\circ f)^{-1}(z_0)= (f^{-1}\circ g^{-1})(z_0)\\
+\Rightarrow& (g\circ f)^{-1}=f^{-1}\circ g^{-1}
+\end{align*}
+c):\\
+\begin{align*}
+&x\in (g\circ f)^{-1}(C)\\
+\Leftrightarrow& \exists y_0\in Y,f(x)=y_0\land g(y_0)\in C\\
+\Leftrightarrow& \exists y_0\in Y,x\in f^{-1}(\{y_0\})\land y_0\in g^{-1}(C)\\
+\Leftrightarrow& x\in f^{-1}(g^{-1}(C))
+\end{align*}
+d):\\
+\begin{align*}
+\text{满射}&:\\
+&\forall (y_0,x_0)\in Y\times X\\
+\Rightarrow& (x_0,y_0)\in X\times Y\land F((x_0,y_0))=(y_0,x_0)\\
+\Rightarrow& F\text{是满射}\\
+\text{单射}&:\\
+&\forall (x_1,y_1)\neq (x_2,y_2),(x_1\neq x_2)\lor (y_1\neq y_2)\\
+\Rightarrow& (y_1,x_1)\neq (y_2,x_2)\\
+\Rightarrow& F\text{是单射}\\
+&\text{对于互逆映射的图像，可以用}F\text{来描述点对之间的关系，应为关于}x=y\text{对称}
+\end{align*}
+\end{solution}
+\begin{exercise}
+请证明:\\
+\begin{align*}
+a)&:\\
+&\text{对于任意映射}f: X\to Y, \text{由}F: x\mapsto (x,f(x))\text{定义的}F:X\to X\times Y\text{是单射}\\
+b)&:\\
+&\text{质点沿圆周Y匀速运动},X\text{是时间轴},f: x\mapsto y\text{是时刻}x\in X\text{与质点位置}y=f(x)\in Y\\
+&\text{之间的对应关系}.\text{请画出} f:X\to Y \text{在} X\times Y \text{上的图像}
+\end{align*}
+\end{exercise}
+\begin{solution}.\\
+\begin{align*}
+a)&:\\
+&\forall x_1\neq x_2,\Rightarrow (x_1,f(x_1))\neq (x_2,f(x_2))\\
+\Rightarrow& F\text{是单射}\\
+b)&:\\
+&\text{假设半径为}R,\text{角速度为}\omega, y=f(x)=(R\omega x)\mathbf{mod}  2\pi R,\text{图像应为一条直线}
+\end{align*}
+    
+\end{solution}
